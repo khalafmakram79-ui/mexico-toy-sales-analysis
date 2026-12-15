@@ -1,0 +1,80 @@
+// DAX measures for the Maven Toys Power BI model.
+// Table names match powerbi/model.md.
+
+// ---------- Core financials ----------
+
+Total Revenue = SUM ( sales[revenue] )
+
+Total Cost = SUM ( sales[cost] )
+
+Gross Profit = SUM ( sales[profit] )
+
+Gross Margin % = DIVIDE ( [Gross Profit], [Total Revenue] )
+
+Units Sold = SUM ( sales[units] )
+
+Revenue per Unit = DIVIDE ( [Total Revenue], [Units Sold] )
+
+
+// ---------- Mix ----------
+
+Revenue Share % =
+DIVIDE ( [Total Revenue], CALCULATE ( [Total Revenue], ALLSELECTED ( products ) ) )
+
+Profit Share % =
+DIVIDE ( [Gross Profit], CALCULATE ( [Gross Profit], ALLSELECTED ( products ) ) )
+
+
+// ---------- Growth (calendar[date] must be marked as the date table) ----------
+
+Revenue LY =
+CALCULATE ( [Total Revenue], SAMEPERIODLASTYEAR ( 'calendar'[date] ) )
+
+Revenue YoY % =
+DIVIDE ( [Total Revenue] - [Revenue LY], [Revenue LY] )
+
+// 2023 stops on 30 September, so compare Jan-Sep only:
+Revenue Jan-Sep =
+CALCULATE ( [Total Revenue], FILTER ( 'calendar', 'calendar'[month] <= 9 ) )
+
+
+// ---------- Stores ----------
+
+Stores Open = DISTINCTCOUNT ( stores[store_id] )
+
+Revenue per Store = DIVIDE ( [Total Revenue], [Stores Open] )
+
+
+// ---------- Inventory ----------
+
+Units On Hand = SUM ( inventory[stock_on_hand] )
+
+Stock Value at Cost =
+SUMX ( inventory, inventory[stock_on_hand] * RELATED ( products[unit_cost] ) )
+
+// Sales velocity: units sold in the last 90 days of the dataset, per day.
+Daily Units Last 90 Days =
+VAR LastSaleDate = CALCULATE ( MAX ( sales[date] ), ALL ( 'calendar' ) )
+VAR Units90 =
+    CALCULATE (
+        [Units Sold],
+        DATESINPERIOD ( 'calendar'[date], LastSaleDate, -90, DAY )
+    )
+RETURN
+    DIVIDE ( Units90, 90 )
+
+// Per store x product. Use inside a visual filtered to a store-product pair,
+// or wrap in SUMX over SUMMARIZE for a portfolio-level figure.
+Days of Supply =
+DIVIDE ( [Units On Hand], [Daily Units Last 90 Days] )
+
+Pairs Out of Stock =
+COUNTROWS ( FILTER ( inventory, inventory[stock_on_hand] = 0 ) )
+
+// Upper-bound weekly revenue the empty shelves would have carried at their own
+// recent run rate. Assumes the customer does not buy a substitute.
+Weekly Revenue at Risk =
+SUMX (
+    FILTER ( inventory, inventory[stock_on_hand] = 0 ),
+    [Daily Units Last 90 Days] * RELATED ( products[unit_price] ) * 7
+)
