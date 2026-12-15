@@ -1,4 +1,0 @@
-data/raw/
-data/*.db
-__pycache__/
-.DS_Store
