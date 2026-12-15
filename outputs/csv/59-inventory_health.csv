@@ -1,0 +1,7 @@
+supply_bucket,store_product_pairs,units_on_hand,value_at_cost
+1 Out of stock,77,0,0.0
+2 No recent sales,93,1349,16657.0
+3 Under 14 days,556,6771,68810.0
+4 14-45 days,554,13513,131159.0
+5 45-120 days,229,5837,60217.0
+6 Over 120 days,84,2272,23367.0

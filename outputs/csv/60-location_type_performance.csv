@@ -1,0 +1,5 @@
+location_type,stores,revenue,revenue_per_store,margin_pct,revenue_share_pct
+Downtown,29,8219596.0,283434.0,27.4,56.9
+Commercial,12,3279140.0,273262.0,28.3,22.7
+Residential,6,1656114.0,276019.0,27.8,11.5
+Airport,3,1289723.0,429908.0,29.3,8.9

@@ -1,0 +1,51 @@
+store_id,store_name,city,location_type,open_date,revenue,profit,margin_pct
+31,Maven Toys Ciudad de Mexico 2,Cuidad de Mexico,Airport,2012-05-04,554553.0,169856.0,30.6
+30,Maven Toys Guadalajara 3,Guadalajara,Airport,2011-10-20,449355.0,121571.0,27.1
+9,Maven Toys Ciudad de Mexico 1,Cuidad de Mexico,Downtown,2004-10-15,433556.0,111296.0,25.7
+17,Maven Toys Toluca 1,Toluca,Downtown,2007-12-09,411157.0,104612.0,25.4
+7,Maven Toys Monterrey 2,Monterrey,Downtown,2003-12-25,372999.0,106783.0,28.6
+46,Maven Toys Guadalajara 4,Guadalajara,Downtown,2015-10-31,348467.0,102178.0,29.3
+42,Maven Toys Hermosillo 3,Hermosillo,Commercial,2014-06-27,344847.0,98825.0,28.7
+39,Maven Toys Xalapa 2,Xalapa,Downtown,2014-04-21,344307.0,88637.0,25.7
+37,Maven Toys Ciudad de Mexico 3,Cuidad de Mexico,Residential,2013-11-28,337425.0,94021.0,27.9
+4,Maven Toys Saltillo 1,Saltillo,Downtown,2000-01-01,330409.0,94252.0,28.5
+47,Maven Toys Monterrey 4,Monterrey,Commercial,2015-11-21,325073.0,79339.0,24.4
+45,Maven Toys Ciudad de Mexico 4,Cuidad de Mexico,Commercial,2015-06-21,323958.0,90385.0,27.9
+41,Maven Toys Hermosillo 2,Hermosillo,Downtown,2014-06-01,323427.0,87995.0,27.2
+14,Maven Toys Guanajuato 1,Guanajuato,Downtown,2007-01-31,313917.0,88002.0,28.0
+10,Maven Toys Campeche 1,Campeche,Downtown,2005-01-14,311786.0,88248.0,28.3
+25,Maven Toys Ciudad Victoria 1,Ciudad Victoria,Downtown,2010-09-08,294804.0,83088.0,28.2
+6,Maven Toys Mexicali 1,Mexicali,Commercial,2003-12-13,294019.0,97206.0,33.1
+13,Maven Toys Mexicali 2,Mexicali,Downtown,2006-08-30,292156.0,77842.0,26.6
+33,Maven Toys Monterrey 3,Monterrey,Airport,2013-03-17,285814.0,86622.0,30.3
+28,Maven Toys Puebla 2,Puebla,Downtown,2011-04-01,282617.0,75082.0,26.6
+22,Maven Toys Guanajuato 2,Guanajuato,Commercial,2010-03-29,278927.0,79550.0,28.5
+2,Maven Toys Monterrey 1,Monterrey,Residential,1995-04-27,277959.0,73985.0,26.6
+21,Maven Toys Santiago 1,Santiago,Downtown,2009-11-23,277598.0,72922.0,26.3
+50,Maven Toys Guanajuato 3,Guanajuato,Residential,2016-05-18,276213.0,67495.0,24.4
+36,Maven Toys Morelia 1,Morelia,Downtown,2013-07-01,273060.0,90484.0,33.1
+38,Maven Toys Chihuahua 2,Chihuahua,Downtown,2014-03-18,268705.0,77263.0,28.8
+44,Maven Toys Puebla 3,Puebla,Residential,2014-12-27,267560.0,78670.0,29.4
+29,Maven Toys Xalapa 1,Xalapa,Commercial,2011-06-21,265813.0,75083.0,28.2
+16,Maven Toys San Luis Potosi 1,San Luis Potosi,Downtown,2007-05-19,263390.0,68880.0,26.2
+3,Maven Toys Guadalajara 2,Guadalajara,Commercial,1999-12-27,262435.0,75752.0,28.9
+1,Maven Toys Guadalajara 1,Guadalajara,Residential,1992-09-18,261843.0,69429.0,26.5
+12,Maven Toys Chetumal 1,Chetumal,Downtown,2006-05-05,258919.0,67940.0,26.2
+19,Maven Toys Puebla 1,Puebla,Commercial,2008-12-16,258534.0,75942.0,29.4
+34,Maven Toys Villahermosa 1,Villahermosa,Downtown,2013-06-07,258211.0,74221.0,28.7
+49,Maven Toys Culiacan 1,Culiacan,Downtown,2016-05-10,251161.0,63959.0,25.5
+48,Maven Toys Saltillo 2,Saltillo,Commercial,2016-03-23,249106.0,68996.0,27.7
+23,Maven Toys Chihuahua 1,Chihuahua,Commercial,2010-06-12,248008.0,69605.0,28.1
+35,Maven Toys Chilpancingo 1,Chilpancingo,Downtown,2013-06-11,242540.0,66558.0,27.4
+27,Maven Toys Oaxaca 1,Oaxaca,Downtown,2010-10-02,242154.0,59618.0,24.6
+24,Maven Toys Aguascalientes 1,Aguascalientes,Downtown,2010-07-31,239997.0,68642.0,28.6
+8,Maven Toys Pachuca 1,Pachuca,Downtown,2004-10-14,237676.0,63989.0,26.9
+32,Maven Toys Hermosillo 1,Hermosillo,Residential,2012-08-31,235115.0,76788.0,32.7
+18,Maven Toys Merida 1,Merida,Downtown,2008-08-22,232098.0,64399.0,27.7
+20,Maven Toys Zacatecas 1,Zacatecas,Downtown,2009-05-29,229983.0,59160.0,25.7
+15,Maven Toys Tuxtla Gutierrez 1,Tuxtla Gutierrez,Downtown,2007-03-05,229698.0,65787.0,28.6
+40,Maven Toys Toluca 2,Toluca,Commercial,2014-05-27,222364.0,58090.0,26.1
+43,Maven Toys Durango 1,Durango,Downtown,2014-06-30,222319.0,62673.0,28.2
+11,Maven Toys Cuernavaca 1,Cuernavaca,Downtown,2005-04-19,221587.0,56811.0,25.6
+5,Maven Toys La Paz 1,La Paz,Downtown,2001-05-31,210898.0,57407.0,27.2
+26,Maven Toys Campeche 2,Campeche,Commercial,2010-09-15,206055.0,58091.0,28.2

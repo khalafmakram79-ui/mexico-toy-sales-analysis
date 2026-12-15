@@ -1,0 +1,78 @@
+store_name,city,location_type,product_name,category,daily_units_last_90d,unit_price,weekly_revenue_at_risk
+Maven Toys Culiacan 1,Culiacan,Downtown,Animal Figures,Toys,5.07,12.99,461.0
+Maven Toys Ciudad de Mexico 4,Cuidad de Mexico,Commercial,Dino Egg,Toys,3.98,10.99,306.0
+Maven Toys Pachuca 1,Pachuca,Downtown,Dino Egg,Toys,3.09,10.99,238.0
+Maven Toys Villahermosa 1,Villahermosa,Downtown,Dino Egg,Toys,2.87,10.99,221.0
+Maven Toys La Paz 1,La Paz,Downtown,Mini Ping Pong Set,Sports & Outdoors,3.08,9.99,215.0
+Maven Toys Puebla 3,Puebla,Residential,Etch A Sketch,Art & Crafts,1.43,20.99,211.0
+Maven Toys Monterrey 3,Monterrey,Airport,Gamer Headphones,Electronics,1.41,20.99,207.0
+Maven Toys Xalapa 2,Xalapa,Downtown,Action Figure,Toys,1.83,15.99,205.0
+Maven Toys Hermosillo 2,Hermosillo,Downtown,Playfoam,Art & Crafts,2.63,10.99,203.0
+Maven Toys Puebla 3,Puebla,Residential,Action Figure,Toys,1.51,15.99,169.0
+Maven Toys Guanajuato 1,Guanajuato,Downtown,Mini Ping Pong Set,Sports & Outdoors,2.32,9.99,162.0
+Maven Toys Monterrey 2,Monterrey,Downtown,Dino Egg,Toys,2.06,10.99,158.0
+Maven Toys Mexicali 2,Mexicali,Downtown,Dino Egg,Toys,2.02,10.99,156.0
+Maven Toys Aguascalientes 1,Aguascalientes,Downtown,Mini Ping Pong Set,Sports & Outdoors,2.2,9.99,154.0
+Maven Toys Monterrey 1,Monterrey,Residential,Action Figure,Toys,1.34,15.99,150.0
+Maven Toys Mexicali 2,Mexicali,Downtown,Action Figure,Toys,1.23,15.99,138.0
+Maven Toys Guanajuato 2,Guanajuato,Commercial,Playfoam,Art & Crafts,1.77,10.99,136.0
+Maven Toys Guadalajara 1,Guadalajara,Residential,Animal Figures,Toys,1.37,12.99,124.0
+Maven Toys Hermosillo 2,Hermosillo,Downtown,Etch A Sketch,Art & Crafts,0.79,20.99,116.0
+Maven Toys Pachuca 1,Pachuca,Downtown,Gamer Headphones,Electronics,0.77,20.99,113.0
+Maven Toys Toluca 2,Toluca,Commercial,Playfoam,Art & Crafts,1.47,10.99,113.0
+Maven Toys Monterrey 1,Monterrey,Residential,Dino Egg,Toys,1.46,10.99,112.0
+Maven Toys Cuernavaca 1,Cuernavaca,Downtown,Mini Ping Pong Set,Sports & Outdoors,1.56,9.99,109.0
+Maven Toys Guadalajara 1,Guadalajara,Residential,Toy Robot,Electronics,0.59,25.99,107.0
+Maven Toys Mexicali 2,Mexicali,Downtown,Foam Disk Launcher,Sports & Outdoors,1.22,11.99,103.0
+Maven Toys Monterrey 2,Monterrey,Downtown,Playfoam,Art & Crafts,1.29,10.99,99.0
+Maven Toys Puebla 2,Puebla,Downtown,Animal Figures,Toys,1.0,12.99,91.0
+Maven Toys Hermosillo 2,Hermosillo,Downtown,Plush Pony,Toys,0.64,19.99,90.0
+Maven Toys Hermosillo 3,Hermosillo,Commercial,Playfoam,Art & Crafts,1.17,10.99,90.0
+Maven Toys Tuxtla Gutierrez 1,Tuxtla Gutierrez,Downtown,Foam Disk Launcher,Sports & Outdoors,0.97,11.99,81.0
+Maven Toys San Luis Potosi 1,San Luis Potosi,Downtown,Playfoam,Art & Crafts,1.02,10.99,79.0
+Maven Toys Guanajuato 3,Guanajuato,Residential,Playfoam,Art & Crafts,1.01,10.99,78.0
+Maven Toys Culiacan 1,Culiacan,Downtown,Hot Wheels 5-Pack,Toys,1.81,5.99,76.0
+Maven Toys La Paz 1,La Paz,Downtown,Etch A Sketch,Art & Crafts,0.51,20.99,75.0
+Maven Toys Zacatecas 1,Zacatecas,Downtown,Mini Ping Pong Set,Sports & Outdoors,1.06,9.99,74.0
+Maven Toys Mexicali 2,Mexicali,Downtown,Etch A Sketch,Art & Crafts,0.48,20.99,70.0
+Maven Toys Guanajuato 1,Guanajuato,Downtown,Plush Pony,Toys,0.48,19.99,67.0
+Maven Toys Xalapa 2,Xalapa,Downtown,Hot Wheels 5-Pack,Toys,1.59,5.99,67.0
+Maven Toys Saltillo 1,Saltillo,Downtown,Toy Robot,Electronics,0.34,25.99,63.0
+Maven Toys Aguascalientes 1,Aguascalientes,Downtown,Playfoam,Art & Crafts,0.8,10.99,62.0
+Maven Toys Guanajuato 3,Guanajuato,Residential,Foam Disk Launcher,Sports & Outdoors,0.72,11.99,61.0
+Maven Toys Merida 1,Merida,Downtown,Playfoam,Art & Crafts,0.74,10.99,57.0
+Maven Toys Xalapa 2,Xalapa,Downtown,Playfoam,Art & Crafts,0.74,10.99,57.0
+Maven Toys Morelia 1,Morelia,Downtown,Chutes & Ladders,Games,0.6,12.99,55.0
+Maven Toys Guanajuato 2,Guanajuato,Commercial,Hot Wheels 5-Pack,Toys,1.28,5.99,54.0
+Maven Toys Puebla 1,Puebla,Commercial,Hot Wheels 5-Pack,Toys,1.26,5.99,53.0
+Maven Toys Hermosillo 1,Hermosillo,Residential,Mini Ping Pong Set,Sports & Outdoors,0.76,9.99,53.0
+Maven Toys La Paz 1,La Paz,Downtown,Foam Disk Launcher,Sports & Outdoors,0.58,11.99,48.0
+Maven Toys Chilpancingo 1,Chilpancingo,Downtown,Hot Wheels 5-Pack,Toys,1.13,5.99,48.0
+Maven Toys Guadalajara 2,Guadalajara,Commercial,Hot Wheels 5-Pack,Toys,1.09,5.99,46.0
+Maven Toys Monterrey 3,Monterrey,Airport,Hot Wheels 5-Pack,Toys,1.09,5.99,46.0
+Maven Toys Mexicali 1,Mexicali,Commercial,Action Figure,Toys,0.36,15.99,40.0
+Maven Toys Ciudad de Mexico 3,Cuidad de Mexico,Residential,Supersoaker Water Gun,Sports & Outdoors,0.38,14.99,40.0
+Maven Toys Ciudad Victoria 1,Ciudad Victoria,Downtown,Splash Balls,Sports & Outdoors,0.62,8.99,39.0
+Maven Toys Puebla 3,Puebla,Residential,Teddy Bear,Toys,0.43,12.99,39.0
+Maven Toys Pachuca 1,Pachuca,Downtown,Glass Marbles,Games,0.49,10.99,38.0
+Maven Toys Guanajuato 2,Guanajuato,Commercial,Barrel O' Slime,Art & Crafts,1.37,3.99,38.0
+Maven Toys Guadalajara 2,Guadalajara,Commercial,Plush Pony,Toys,0.26,19.99,36.0
+Maven Toys Hermosillo 2,Hermosillo,Downtown,Chutes & Ladders,Games,0.38,12.99,34.0
+Maven Toys Monterrey 1,Monterrey,Residential,Etch A Sketch,Art & Crafts,0.22,20.99,33.0
+Maven Toys Puebla 2,Puebla,Downtown,Hot Wheels 5-Pack,Toys,0.76,5.99,32.0
+Maven Toys La Paz 1,La Paz,Downtown,Playfoam,Art & Crafts,0.38,10.99,29.0
+Maven Toys Ciudad de Mexico 3,Cuidad de Mexico,Residential,Mr. Potatohead,Toys,0.41,9.99,29.0
+Maven Toys La Paz 1,La Paz,Downtown,Hot Wheels 5-Pack,Toys,0.68,5.99,28.0
+Maven Toys Oaxaca 1,Oaxaca,Downtown,Etch A Sketch,Art & Crafts,0.19,20.99,28.0
+Maven Toys Puebla 1,Puebla,Commercial,Etch A Sketch,Art & Crafts,0.14,20.99,21.0
+Maven Toys Ciudad de Mexico 4,Cuidad de Mexico,Commercial,Playfoam,Art & Crafts,0.27,10.99,21.0
+Maven Toys Aguascalientes 1,Aguascalientes,Downtown,Foam Disk Launcher,Sports & Outdoors,0.23,11.99,20.0
+Maven Toys Guadalajara 1,Guadalajara,Residential,Classic Dominoes,Games,0.28,9.99,19.0
+Maven Toys Aguascalientes 1,Aguascalientes,Downtown,Hot Wheels 5-Pack,Toys,0.42,5.99,18.0
+Maven Toys Pachuca 1,Pachuca,Downtown,Hot Wheels 5-Pack,Toys,0.4,5.99,17.0
+Maven Toys Mexicali 2,Mexicali,Downtown,Playfoam,Art & Crafts,0.19,10.99,15.0
+Maven Toys Guanajuato 1,Guanajuato,Downtown,Hot Wheels 5-Pack,Toys,0.32,5.99,14.0
+Maven Toys Chihuahua 2,Chihuahua,Downtown,Foam Disk Launcher,Sports & Outdoors,0.16,11.99,13.0
+Maven Toys Puebla 1,Puebla,Commercial,Teddy Bear,Toys,0.1,12.99,9.0
+Maven Toys Saltillo 2,Saltillo,Commercial,Teddy Bear,Toys,0.08,12.99,7.0
+Maven Toys Hermosillo 3,Hermosillo,Commercial,Jenga,Games,0.09,9.99,6.0
